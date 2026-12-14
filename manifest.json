@@ -1,17 +1,32 @@
+
 {
   "id": "./",
   "name": "BOOM BUDGET MANAGER",
   "short_name": "Boom Budget",
-  "description": "Simamia boom, matumizi ya kila siku, bajeti na akiba.",
+  "description": "Simamia boom, matumizi ya kila siku, bajeti za makundi na akiba yako kwa urahisi.",
   "lang": "sw-TZ",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
   "orientation": "portrait",
   "background_color": "#f1f5f9",
   "theme_color": "#0f766e",
+  "prefer_related_applications": false,
   "icons": [
-    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
