@@ -1,59 +1,228 @@
 <!doctype html>
 <html lang="sw">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#071b2b"><meta name="description" content="BOOM BUDGET MANAGER - dhibiti boom, matumizi na akiba yako.">
-<title>BOOM BUDGET MANAGER</title><link rel="manifest" href="./manifest.json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071b2b">
+<meta name="description" content="BOOM BUDGET MANAGER - dhibiti boom, matumizi na akiba yako.">
+<title>BOOM BUDGET MANAGER</title>
+<link rel="manifest" href="./manifest.json">
 <style>
-:root{--navy:#071b2b;--navy2:#10334b;--cyan:#19c6d2;--bg:#f2f6f9;--white:#fff;--text:#102334;--muted:#647789;--line:#e2eaf0;--green:#16865b;--red:#d44848;--amber:#b7791f;--shadow:0 7px 22px #071b2b0c;--radius:17px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}.app{max-width:960px;margin:auto;padding:14px 12px calc(28px + env(safe-area-inset-bottom))}.hero{padding:21px;border-radius:21px;color:#fff;background:linear-gradient(135deg,var(--navy),var(--navy2));box-shadow:var(--shadow)}.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:47px;height:47px;border-radius:14px;background:var(--cyan);color:var(--navy);font-size:25px;font-weight:900}h1{margin:0;font-size:clamp(1.1rem,4vw,1.6rem)}.tag{margin:4px 0 0;color:#c7d9e4;font-size:.84rem}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.chip{padding:6px 10px;border:1px solid #ffffff30;border-radius:30px;color:#e5f5fb;font-size:.73rem}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.stat,.panel{min-width:0;padding:14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);box-shadow:var(--shadow)}.stat-label{color:var(--muted);font-size:.7rem;font-weight:750;letter-spacing:.04em;text-transform:uppercase}.stat-value{margin-top:7px;font-size:clamp(.9rem,3.5vw,1.25rem);font-weight:850;overflow-wrap:anywhere}.help{margin-top:5px;color:var(--muted);font-size:.73rem;line-height:1.4}.green{color:var(--green)!important}.red{color:var(--red)!important}.amber{color:var(--amber)!important}.section-title{margin:22px 2px 10px;font-size:1rem}.panel{margin-top:12px}.panel h2{margin:0 0 13px;font-size:1rem}.progress-meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:.8rem}.track{height:10px;margin-top:9px;overflow:hidden;border-radius:20px;background:#e8eff3}.fill{height:100%;width:0;border-radius:20px;background:var(--cyan);transition:width .2s}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field{min-width:0;margin-bottom:10px}label{display:block;margin-bottom:6px;font-size:.82rem;font-weight:750}input,select{width:100%;min-height:45px;padding:10px 12px;border:1px solid #d6e1e8;border-radius:10px;background:#fff;color:var(--text);outline:none}input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #19c6d220}.btn{min-height:43px;padding:9px 13px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-weight:800}.btn.cyan{background:var(--cyan);color:var(--navy)}.btn.light{background:#edf4f7;color:var(--navy)}.btn.danger{background:#fff0f0;color:var(--red)}.btn.small{min-height:33px;padding:6px 9px;font-size:.76rem}.full{width:100%}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions .btn{flex:1}.category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:13px}.category{min-width:0;padding:11px;border:1px solid var(--line);border-radius:12px;background:#fbfdfe}.cat-top{display:flex;justify-content:space-between;gap:6px;font-size:.82rem;font-weight:800}.badge{padding:3px 7px;border-radius:20px;background:#e4fbfc;color:#08727a;font-size:.67rem;white-space:nowrap}.cat-line{margin-top:6px;color:var(--muted);font-size:.75rem}.cat-balance{margin-top:7px;font-size:.79rem;font-weight:800}.daily-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.daily-box{padding:10px 8px;border-radius:11px;background:#f4f8fa}.daily-box .stat-value{font-size:.9rem}.note{margin:9px 0 0;color:var(--muted);font-size:.76rem;line-height:1.5}.toolbar{display:grid;grid-template-columns:1.2fr 1fr;gap:9px}.toolbar .field{margin:0}.summary{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:.8rem}.tx-list{list-style:none;padding:0;margin:0}.tx{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:12px 0;border-bottom:1px solid var(--line)}.tx:last-child{border:0}.tx-name{font-size:.86rem;font-weight:800;overflow-wrap:anywhere}.tx-meta{margin-top:4px;color:var(--muted);font-size:.72rem}.tx-side{display:flex;align-items:center;gap:8px;white-space:nowrap}.tx-amount{font-size:.82rem;font-weight:850}.empty{padding:20px 6px;text-align:center;color:var(--muted);font-size:.84rem}.analytics{margin:12px 0}.analytics-head{display:flex;justify-content:space-between;gap:8px;font-size:.79rem}.footer{padding:16px 5px 0;color:var(--muted);font-size:.73rem;line-height:1.5;text-align:center}.hidden{display:none!important}@media(max-width:520px){.app{padding:10px 9px calc(24px + env(safe-area-inset-bottom))}.hero{padding:17px}.stats{gap:7px}.stat{padding:10px 8px;border-radius:13px}.stat-label{font-size:.63rem}.stat-value{font-size:.88rem}.help{font-size:.66rem}.panel{padding:12px;border-radius:14px}.fields,.toolbar{grid-template-columns:1fr;gap:0}.category-grid{gap:7px}.category{padding:9px}.cat-top{font-size:.75rem}.daily-grid{gap:6px}.daily-box{padding:8px 6px}.daily-box .stat-value{font-size:.82rem}.tx-side{flex-direction:column;align-items:flex-end;gap:3px}}@media(max-width:350px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
-</style></head>
-<body><main class="app">
+:root{--navy:#071b2b;--navy2:#10334b;--cyan:#19c6d2;--bg:#f2f6f9;--white:#fff;--text:#102334;--muted:#647789;--line:#e2eaf0;--green:#16865b;--red:#d44848;--amber:#b7791f;--shadow:0 7px 22px #071b2b0c;--radius:17px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}
+.app{max-width:960px;margin:auto;padding:14px 12px calc(28px + env(safe-area-inset-bottom))}
+.hero{padding:21px;border-radius:21px;color:#fff;background:linear-gradient(135deg,var(--navy),var(--navy2));box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:47px;height:47px;border-radius:14px;background:var(--cyan);color:var(--navy);font-size:25px;font-weight:900}
+h1{margin:0;font-size:clamp(1.1rem,4vw,1.6rem)}.tag{margin:4px 0 0;color:#c7d9e4;font-size:.84rem}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.chip{padding:6px 10px;border:1px solid #ffffff30;border-radius:30px;color:#e5f5fb;font-size:.73rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.stat,.panel{min-width:0;padding:14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);box-shadow:var(--shadow)}
+.stat-label{color:var(--muted);font-size:.7rem;font-weight:750;letter-spacing:.04em;text-transform:uppercase}.stat-value{margin-top:7px;font-size:clamp(.9rem,3.5vw,1.25rem);font-weight:850;overflow-wrap:anywhere}
+.help{margin-top:5px;color:var(--muted);font-size:.73rem;line-height:1.4}.green{color:var(--green)!important}.red{color:var(--red)!important}.amber{color:var(--amber)!important}
+.section-title{margin:22px 2px 10px;font-size:1rem}.panel{margin-top:12px}.panel h2{margin:0 0 13px;font-size:1rem}
+.progress-meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:.8rem}.track{height:10px;margin-top:9px;overflow:hidden;border-radius:20px;background:#e8eff3}.fill{height:100%;width:0;border-radius:20px;background:var(--cyan);transition:width .2s}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field{min-width:0;margin-bottom:10px}label{display:block;margin-bottom:6px;font-size:.82rem;font-weight:750}
+input,select{width:100%;min-height:45px;padding:10px 12px;border:1px solid #d6e1e8;border-radius:10px;background:#fff;color:var(--text);outline:none}input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #19c6d220}
+.btn{min-height:43px;padding:9px 13px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-weight:800;cursor:pointer}.btn.cyan{background:var(--cyan);color:var(--navy)}.btn.light{background:#edf4f7;color:var(--navy)}.btn.danger{background:#fff0f0;color:var(--red)}.btn.small{min-height:33px;padding:6px 9px;font-size:.76rem}.full{width:100%}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions .btn{flex:1}
+.category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:13px}.category{min-width:0;padding:11px;border:1px solid var(--line);border-radius:12px;background:#fbfdfe}.cat-top{display:flex;justify-content:space-between;gap:6px;font-size:.82rem;font-weight:800}.badge{padding:3px 7px;border-radius:20px;background:#e4fbfc;color:#08727a;font-size:.67rem;white-space:nowrap}.cat-line{margin-top:6px;color:var(--muted);font-size:.75rem}.cat-balance{margin-top:7px;font-size:.79rem;font-weight:800}
+.daily-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.daily-box{padding:10px 8px;border-radius:11px;background:#f4f8fa}.daily-box .stat-value{font-size:.9rem}
+.note{margin:9px 0 0;color:var(--muted);font-size:.76rem;line-height:1.5}.toolbar{display:grid;grid-template-columns:1.2fr 1fr;gap:9px}.toolbar .field{margin:0}.summary{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:.8rem}
+.tx-list{list-style:none;padding:0;margin:0}.tx{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:12px 0;border-bottom:1px solid var(--line)}.tx:last-child{border:0}.tx-name{font-size:.86rem;font-weight:800;overflow-wrap:anywhere}.tx-meta{margin-top:4px;color:var(--muted);font-size:.72rem}.tx-side{display:flex;align-items:center;gap:8px;white-space:nowrap}.tx-amount{font-size:.82rem;font-weight:850}.empty{padding:20px 6px;text-align:center;color:var(--muted);font-size:.84rem}.analytics{margin:12px 0}.analytics-head{display:flex;justify-content:space-between;gap:8px;font-size:.79rem}.footer{padding:16px 5px 0;color:var(--muted);font-size:.73rem;line-height:1.5;text-align:center}.hidden{display:none!important}
+@media(max-width:520px){.app{padding:10px 9px calc(24px + env(safe-area-inset-bottom))}.hero{padding:17px}.stats{gap:7px}.stat{padding:10px 8px;border-radius:13px}.stat-label{font-size:.63rem}.stat-value{font-size:.88rem}.help{font-size:.66rem}.panel{padding:12px;border-radius:14px}.fields,.toolbar{grid-template-columns:1fr;gap:0}.category-grid{gap:7px}.category{padding:9px}.cat-top{font-size:.75rem}.daily-grid{gap:6px}.daily-box{padding:8px 6px}.daily-box .stat-value{font-size:.82rem}.tx-side{flex-direction:column;align-items:flex-end;gap:3px}}
+@media(max-width:350px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
+</style>
+</head>
+<body>
+<main class="app">
 <header class="hero"><div class="brand"><div class="logo">B</div><div><h1>BOOM BUDGET MANAGER</h1><p class="tag">Panga matumizi. Linda akiba. Dhibiti boom.</p></div></div><div class="chips"><span class="chip">📱 Imeboreshwa kwa Android</span><span class="chip">🔒 Hifadhi ya ndani ya simu</span></div></header>
-<section class="stats"><article class="stat"><div class="stat-label">Jumla ya Boom</div><div class="stat-value" id="totalBoom">TZS 0</div><div class="help">Fedha ulizopokea</div></article><article class="stat"><div class="stat-label">Matumizi</div><div class="stat-value red" id="totalSpent">TZS 0</div><div class="help">Bila kujumuisha akiba</div></article><article class="stat"><div class="stat-label">Baki Inayopatikana</div><div class="stat-value green" id="balance">TZS 0</div><div class="help">Baada ya matumizi na akiba</div></article></section>
+
+<section class="stats">
+<article class="stat"><div class="stat-label">Jumla ya Boom</div><div class="stat-value" id="totalBoom">TZS 0</div><div class="help">Fedha ulizopokea</div></article>
+<article class="stat"><div class="stat-label">Matumizi</div><div class="stat-value red" id="totalSpent">TZS 0</div><div class="help">Bila kujumuisha akiba</div></article>
+<article class="stat"><div class="stat-label">Baki Inayopatikana</div><div class="stat-value green" id="balance">TZS 0</div><div class="help">Baada ya matumizi na akiba</div></article>
+</section>
 <section class="panel"><div class="progress-meta"><span>Matumizi dhidi ya boom</span><strong id="usagePct">0%</strong></div><div class="track"><div class="fill" id="usageBar"></div></div><p class="note" id="usageNote">Weka taarifa za boom kuanza.</p></section>
-<h2 class="section-title">Muhtasari wa kipindi</h2><section class="stats"><article class="stat"><div class="stat-label">Siku Zilizobaki</div><div class="stat-value" id="daysLeft">-</div><div class="help" id="endNote">Weka tarehe ya mwisho</div></article><article class="stat"><div class="stat-label">Wastani kwa Siku</div><div class="stat-value" id="average">TZS 0</div><div class="help">Matumizi hadi sasa</div></article><article class="stat"><div class="stat-label">Kikomo Salama / Siku</div><div class="stat-value" id="safeLimit">TZS 0</div><div class="help">Baki ÷ siku zilizobaki</div></article></section>
-<section class="panel"><h2>1. Taarifa za boom</h2><form id="boomForm"><div class="fields"><div class="field"><label for="boom">Jumla ya boom (TZS)</label><input id="boom" type="number" min="0" step="1" inputmode="numeric" placeholder="Mfano: 500000" required></div><div class="field"><label for="start">Tarehe ya kuanza</label><input id="start" type="date" required></div><div class="field"><label for="end">Tarehe ya mwisho</label><input id="end" type="date" required></div></div><button class="btn cyan full">Hifadhi taarifa za boom</button></form></section>
-<section class="panel"><h2>2. Rekodi matumizi au akiba</h2><form id="expenseForm"><div class="fields"><div class="field"><label for="description">Maelezo</label><input id="description" maxlength="100" placeholder="Mfano: Chakula cha mchana" required></div><div class="field"><label for="amount">Kiasi (TZS)</label><input id="amount" type="number" min="1" step="1" inputmode="numeric" placeholder="Mfano: 5000" required></div><div class="field"><label for="category">Kundi</label><select id="category"></select></div><div class="field"><label for="expenseDate">Tarehe</label><input id="expenseDate" type="date" required></div></div><button class="btn full">＋ Ongeza rekodi</button></form><p class="note">Chagua “Akiba” unapoweka fedha pembeni. Akiba itahesabiwa tofauti na matumizi ya kawaida.</p></section>
-<section class="panel"><h2>3. Bajeti za makundi</h2><form id="budgetForm"><div class="fields"><div class="field"><label for="budgetCategory">Kundi</label><select id="budgetCategory"></select></div><div class="field"><label for="budgetAmount">Bajeti (TZS)</label><input id="budgetAmount" type="number" min="0" step="1" inputmode="numeric" placeholder="Mfano: 100000" required></div></div><button class="btn light full">Hifadhi bajeti ya kundi</button></form><div class="category-grid" id="categorySummary"></div></section>
-<section class="panel"><h2>4. Kikomo cha matumizi ya kila siku</h2><form id="limitForm"><div class="field"><label for="dailyLimit">Kikomo kwa siku (TZS)</label><input id="dailyLimit" type="number" min="0" step="1" inputmode="numeric" placeholder="Mfano: 10000" required></div><button class="btn light full">Hifadhi kikomo</button></form><div class="daily-grid"><div class="daily-box"><div class="stat-label">Leo umetumia</div><div class="stat-value" id="todaySpent">TZS 0</div></div><div class="daily-box"><div class="stat-label">Baki ya leo</div><div class="stat-value green" id="todayBalance">TZS 0</div></div><div class="daily-box"><div class="stat-label">Hali</div><div class="stat-value" id="todayStatus">-</div></div></div><div class="track"><div class="fill" id="todayBar"></div></div><p class="note" id="todayNote">Weka kikomo cha matumizi ya leo.</p></section>
-<section class="panel"><h2>5. Uchambuzi wa matumizi</h2><div class="stats" style="margin:0 0 12px"><article class="stat"><div class="stat-label">Rekodi</div><div class="stat-value" id="recordCount">0</div></article><article class="stat"><div class="stat-label">Akiba yote</div><div class="stat-value green" id="savings">TZS 0</div></article><article class="stat"><div class="stat-label">Kundi kuu</div><div class="stat-value" id="topCategory" style="font-size:.9rem">-</div></article></div><div id="analytics"></div></section>
-<section class="panel"><h2>6. Historia ya rekodi</h2><div class="toolbar"><div class="field"><label for="search">Tafuta</label><input id="search" type="search" placeholder="Tafuta maelezo au tarehe"></div><div class="field"><label for="filterCategory">Chuja kundi</label><select id="filterCategory"></select></div></div><div class="actions" style="margin:4px 0 10px"><button class="btn light small" id="clearFilters" type="button">Ondoa vichujio</button><button class="btn cyan small" id="csvExport" type="button">Pakua CSV</button><button class="btn light small" id="backupExport" type="button">Backup JSON</button></div><div class="summary"><span id="visibleCount">0 rekodi</span><strong id="visibleTotal">TZS 0</strong></div><ul class="tx-list" id="transactions"></ul></section>
+
+<h2 class="section-title">Muhtasari wa kipindi</h2>
+<section class="stats">
+<article class="stat"><div class="stat-label">Siku Zilizobaki</div><div class="stat-value" id="daysLeft">-</div><div class="help" id="endNote">Weka tarehe ya mwisho</div></article>
+<article class="stat"><div class="stat-label">Wastani kwa Siku</div><div class="stat-value" id="average">TZS 0</div><div class="help">Matumizi hadi sasa</div></article>
+<article class="stat"><div class="stat-label">Kikomo Salama / Siku</div><div class="stat-value" id="safeLimit">TZS 0</div><div class="help">Baki ÷ siku zilizobaki</div></article>
+</section>
+
+<section class="panel"><h2>1. Taarifa za boom</h2><form id="boomForm"><div class="fields">
+<div class="field"><label for="boom">Jumla ya boom (TZS)</label><input id="boom" type="number" min="0" step="1" inputmode="numeric" placeholder="Mfano: 500000" required></div>
+<div class="field"><label for="start">Tarehe ya kuanza</label><input id="start" type="date" required></div>
+<div class="field"><label for="end">Tarehe ya mwisho</label><input id="end" type="date" required></div>
+</div><button class="btn cyan full" type="submit">Hifadhi taarifa za boom</button></form></section>
+
+<section class="panel"><h2>2. Rekodi matumizi au akiba</h2><form id="expenseForm"><div class="fields">
+<div class="field"><label for="description">Maelezo</label><input id="description" maxlength="100" placeholder="Mfano: Chakula cha mchana" required></div>
+<div class="field"><label for="amount">Kiasi (TZS)</label><input id="amount" type="number" min="1" step="1" inputmode="numeric" placeholder="Mfano: 5000" required></div>
+<div class="field"><label for="category">Kundi</label><select id="category"></select></div>
+<div class="field"><label for="expenseDate">Tarehe</label><input id="expenseDate" type="date" required></div>
+</div><button class="btn full" type="submit">＋ Ongeza rekodi</button></form><p class="note">Chagua “Akiba” unapoweka fedha pembeni. Akiba itahesabiwa tofauti na matumizi ya kawaida.</p></section>
+
+<section class="panel"><h2>3. Bajeti za makundi</h2><form id="budgetForm"><div class="fields">
+<div class="field"><label for="budgetCategory">Kundi</label><select id="budgetCategory"></select></div>
+<div class="field"><label for="budgetAmount">Bajeti (TZS)</label><input id="budgetAmount" type="number" min="0" step="1" inputmode="numeric" placeholder="Mfano: 100000" required></div>
+</div><button class="btn light full" type="submit">Hifadhi bajeti ya kundi</button></form><div class="category-grid" id="categorySummary"></div></section>
+
+<section class="panel"><h2>4. Kikomo cha matumizi ya kila siku</h2><form id="limitForm"><div class="field"><label for="dailyLimit">Kikomo kwa siku (TZS)</label><input id="dailyLimit" type="number" min="0" step="1" inputmode="numeric" placeholder="Mfano: 10000" required></div><button class="btn light full" type="submit">Hifadhi kikomo</button></form>
+<div class="daily-grid"><div class="daily-box"><div class="stat-label">Leo umetumia</div><div class="stat-value" id="todaySpent">TZS 0</div></div><div class="daily-box"><div class="stat-label">Baki ya leo</div><div class="stat-value green" id="todayBalance">TZS 0</div></div><div class="daily-box"><div class="stat-label">Hali</div><div class="stat-value" id="todayStatus">-</div></div></div><div class="track"><div class="fill" id="todayBar"></div></div><p class="note" id="todayNote">Weka kikomo cha matumizi ya leo.</p></section>
+
+<section class="panel"><h2>5. Uchambuzi wa matumizi</h2><div class="stats" style="margin:0 0 12px">
+<article class="stat"><div class="stat-label">Rekodi</div><div class="stat-value" id="recordCount">0</div></article>
+<article class="stat"><div class="stat-label">Akiba yote</div><div class="stat-value green" id="savings">TZS 0</div></article>
+<article class="stat"><div class="stat-label">Kundi kuu</div><div class="stat-value" id="topCategory" style="font-size:.9rem">-</div></article>
+</div><div id="analytics"></div></section>
+
+<section class="panel"><h2>6. Historia ya rekodi</h2><div class="toolbar">
+<div class="field"><label for="search">Tafuta</label><input id="search" type="search" placeholder="Tafuta maelezo au tarehe"></div>
+<div class="field"><label for="filterCategory">Chuja kundi</label><select id="filterCategory"></select></div>
+</div><div class="actions" style="margin:4px 0 10px"><button class="btn light small" id="clearFilters" type="button">Ondoa vichujio</button><button class="btn cyan small" id="csvExport" type="button">Pakua CSV</button><button class="btn light small" id="backupExport" type="button">Backup JSON</button></div>
+<div class="summary"><span id="visibleCount">0 rekodi</span><strong id="visibleTotal">TZS 0</strong></div><ul class="tx-list" id="transactions"></ul></section>
+
 <section class="panel"><h2>7. Usalama wa taarifa</h2><p class="note" style="margin-top:0">Taarifa huhifadhiwa kwenye browser ya simu hii. Pakua backup mara kwa mara ili uweze kurejesha taarifa ukibadilisha simu au browser.</p><div class="actions"><button class="btn light" id="backupImport" type="button">Rejesha backup JSON</button><button class="btn danger" id="resetAll" type="button">Futa taarifa zote</button></div><input id="backupFile" type="file" accept="application/json,.json" class="hidden"></section>
-<footer class="footer">BOOM BUDGET MANAGER · Tumia fedha kwa mpango, si kwa kubahatisha.</footer></main>
+<footer class="footer">BOOM BUDGET MANAGER · Tumia fedha kwa mpango, si kwa kubahatisha.</footer>
+</main>
+
 <script>
-(()=>{'use strict';
-const KEY='boomBudgetManagerData_v6',OLD=['boom_budget_app_v5','boom_budget_app_v4','boom_budget_app_v3'];
+(function(){
+'use strict';
+const KEY='boomBudgetManagerData_v7';
+const OLD=['boomBudgetManagerData_v6','boom_budget_app_v5','boom_budget_app_v4','boom_budget_app_v3'];
 const CATS=['Chakula','Nauli','Bundle / Mawasiliano','Masomo / Stationery','Malazi','Akiba','Mengineyo'];
-const $=id=>document.getElementById(id),DAY=86400000;
-const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
-const parseDate=s=>{if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;const [y,m,d]=s.split('-').map(Number),v=new Date(y,m-1,d);return v.getFullYear()===y&&v.getMonth()===m-1&&v.getDate()===d?v:null};
+const $=id=>document.getElementById(id);
+const DAY=86400000;
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());};
+const parseDate=s=>{if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;const p=s.split('-').map(Number),d=new Date(p[0],p[1]-1,p[2]);return d.getFullYear()===p[0]&&d.getMonth()===p[1]-1&&d.getDate()===p[2]?d:null;};
 const money=n=>'TZS '+Math.round(Number(n)||0).toLocaleString('en-US');
-const safeNum=v=>{const n=Number(v);return Number.isFinite(n)&&n>=0?n:0};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeNum=v=>{const n=Number(v);return Number.isFinite(n)&&n>=0?n:0;};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const blank=()=>Object.fromEntries(CATS.map(c=>[c,0]));
-const id=()=>crypto?.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random().toString(36).slice(2)}`;
-function load(){try{let s=localStorage.getItem(KEY);if(!s)for(const k of OLD){s=localStorage.getItem(k);if(s)break}return s?JSON.parse(s):{}}catch(e){console.warn(e);return{}}}
-function normalize(x){const t=today(),budgets=blank();if(x.budgets&&typeof x.budgets==='object')CATS.forEach(c=>budgets[c]=safeNum(x.budgets[c]));return{boom:safeNum(x.boom),start:parseDate(x.start)?x.start:iso(t),end:parseDate(x.end)?x.end:iso(new Date(t.getTime()+30*DAY)),dailyLimit:safeNum(x.dailyLimit),budgets,expenses:Array.isArray(x.expenses)?x.expenses.filter(a=>a&&typeof a.description==='string'&&Number.isFinite(Number(a.amount))&&Number(a.amount)>0&&parseDate(a.date)&&CATS.includes(a.category)).map(a=>({id:String(a.id||id()),description:a.description.slice(0,100),amount:Number(a.amount),category:a.category,date:a.date})):[]}}
+const makeId=()=>('id-'+Date.now()+'-'+Math.random().toString(36).slice(2,10));
+
+function load(){
+  try{
+    let raw=localStorage.getItem(KEY);
+    if(!raw){for(const oldKey of OLD){raw=localStorage.getItem(oldKey);if(raw)break;}}
+    return raw?JSON.parse(raw):{};
+  }catch(err){console.error('Load error:',err);return {};}
+}
+function normalize(x){
+  x=x&&typeof x==='object'?x:{};
+  const t=today(),budgets=blank();
+  if(x.budgets&&typeof x.budgets==='object')CATS.forEach(c=>budgets[c]=safeNum(x.budgets[c]));
+  const expenses=Array.isArray(x.expenses)?x.expenses.filter(a=>a&&typeof a.description==='string'&&Number.isFinite(Number(a.amount))&&Number(a.amount)>0&&parseDate(a.date)&&CATS.includes(a.category)).map(a=>({id:String(a.id||makeId()),description:a.description.slice(0,100),amount:Number(a.amount),category:a.category,date:a.date})):[];
+  return {boom:safeNum(x.boom),start:parseDate(x.start)?x.start:iso(t),end:parseDate(x.end)?x.end:iso(new Date(t.getTime()+30*DAY)),dailyLimit:safeNum(x.dailyLimit),budgets,expenses};
+}
 let state=normalize(load());
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch(e){alert('Imeshindikana kuhifadhi taarifa. Angalia nafasi ya browser.');return false}}
-function saveRender(){save();render()}
-const sum=a=>a.reduce((n,x)=>n+x.amount,0),totals=()=>{const t=blank();state.expenses.forEach(x=>t[x.category]+=x.amount);return t};
-const spent=()=>sum(state.expenses.filter(x=>x.category!=='Akiba')),savings=()=>sum(state.expenses.filter(x=>x.category==='Akiba')),balance=()=>state.boom-spent()-savings();
-function fillSelects(){const o=CATS.map(c=>`<option>${esc(c)}</option>`).join('');$('category').innerHTML=o;$('budgetCategory').innerHTML=o;$('filterCategory').innerHTML='<option value="ALL">Makundi yote</option>'+o}
-function sync(){ $('boom').value=state.boom||'';$('start').value=state.start;$('end').value=state.end;$('dailyLimit').value=state.dailyLimit||'';$('expenseDate').value=iso(today());$('budgetAmount').value=state.budgets[$('budgetCategory').value]||'' }
-$('budgetCategory').addEventListener('change',()=>$('budgetAmount').value=state.budgets[$('budgetCategory').value]||'');
-$('boomForm').addEventListener('submit',e=>{e.preventDefault();const b=Number($('boom').value),s=$('start').value,en=$('end').value;if(!Number.isFinite(b)||b<0||!parseDate(s)||!parseDate(en)||en<s)return alert('Weka kiasi na tarehe sahihi. Tarehe ya mwisho isiwe kabla ya tarehe ya kuanza.');state.boom=b;state.start=s;state.end=en;saveRender();alert('Taarifa za boom zimehifadhiwa.')});
-$('expenseForm').addEventListener('submit',e=>{e.preventDefault();const description=$('description').value.trim(),amount=Number($('amount').value),category=$('category').value,date=$('expenseDate').value;if(!description||description.length>100||!Number.isFinite(amount)||amount<=0||!CATS.includes(category)||!parseDate(date))return alert('Jaza taarifa zote kwa usahihi.');state.expenses.push({id:id(),description,amount,category,date});saveRender();$('description').value='';$('amount').value='';$('expenseDate').value=iso(today());alert(category==='Akiba'?'Akiba imeongezwa.':'Matumizi yamehifadhiwa.')});
-$('budgetForm').addEventListener('submit',e=>{e.preventDefault();const c=$('budgetCategory').value,n=Number($('budgetAmount').value);if(!CATS.includes(c)||!Number.isFinite(n)||n<0)return alert('Weka bajeti sahihi.');state.budgets[c]=n;saveRender();alert('Bajeti imehifadhiwa.')});
-$('limitForm').addEventListener('submit',e=>{e.preventDefault();const n=Number($('dailyLimit').value);if(!Number.isFinite(n)||n<0)return alert('Weka kikomo sahihi.');state.dailyLimit=n;saveRender();alert('Kikomo kimehifadhiwa.')});
-function filtered(){const q=$('search').value.trim().toLowerCase(),c=$('filterCategory').value;return state.expenses.slice().sort((a,b)=>b.date.localeCompare(a.date)).filter(x=>(c==='ALL'||x.category===c)&&(!q||`${x.description} ${x.category} ${x.date} ${x.amount}`.toLowerCase().includes(q)))}
-$('search').addEventListener('input',renderHistory);$('filterCategory').addEventListener('change',renderHistory);$('clearFilters').addEventListener('click',()=>{$('search').value='';$('filterCategory').value='ALL';renderHistory()});
-function download(data,type,name){const u=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1200)}
-const csv=v=>{v=String(v??'');return /[",\r\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
-$('csvExport').addEventListener('click',()=>{const rows=filtered();if(!rows.length)return alert('Hakuna rekodi za kupakua.');const lines=[['Tarehe','Maelezo','Kundi','Kiasi (TZS)'].map(csv).join(',')];rows.forEach(x=>lines.push([x.date,x.description,x.category,x.amount].map(csv).join(',')));lines.push(['','','JUMLA',sum(rows)].map(csv).join(','));download('\uFEFF'+lines.join('\r\n'),'text/csv;charset=utf-8;',`BBM-Historia-${iso(today())}.csv`)});
-$('backupExport').addEventListener('click',()=>download(JSON.stringify({app:'BOOM BUDGET MANAGER',version:6,data:state},null,2),'application/json',`BBM-Backup-${iso(today())}.json`));
-$('backupImport').addEventListener('click',()=>$('backupFile').click());$('backupFile').addEventListener('change',async e=>{const f=e.target.files?.[0];if(!f)return;try{const x=JSON.parse(await f.text()),candidate=normalize(x.data&&typeof x.data==='object'?x.data:x);if(!confirm('Backup itabadilisha taarifa zilizopo. Una uhakika?'))return;state=candidate;save();sync();render();alert('Backup imerejeshwa.')}catch(err){alert('Faili si backup halali ya BOOM BUDGET MANAGER.')}finally{e.target.value=''}});
-$('transactions').addEventListener('click',e=>{const b=e.target.closest('[data-delete]');if(!b)return;if(!confirm('Futa rekodi hii?'))return;state.expenses=state.expenses.filter(x=>x.id!==b.dataset.delete);saveRender()});
-$('resetAll').addEventListener('click',()=>{if(!confirm('Taarifa zote za bajeti na matumizi zitafutwa kwenye simu hii. Una uhakika?'))return;const t=today();state=normalize({start:iso(t),end:iso(new Date(t.getTime()+30*DAY))});sync();saveRender();alert('Taarifa zote zimefutwa.')});
-function renderCategories(){const t=totals();$('categorySummary').innerHTML=CATS.map(c=>{const b=state.budgets[c],u=t[c],d=b-u,p=b?Math.min(100,u/b*100):0,over=b>0&&u>b;return `<article class="category"><div class="cat-top"><span>${esc(c)}</span><span class="badge">${b?Math.round(p)+'%':'Hakuna bajeti'}</span></div><div class="cat-line">Bajeti: ${money(b)}</div><div class="cat-line">${c==='Akiba'?'Umeweka':'Umetumia'}: ${money(u)}</div><div class="track"><div class="fill" style="width:${p}%;background:${over?'var(--red)':'var(--cyan)'}"></div></div><div class="cat-balance ${over?'red':'green'}">${d<0?'Umezidisha: ':'Baki: '}${money(Math.abs(d))}</div></article>`}).join('')}
-function renderDaily(){c
+
+function save(){
+  try{
+    localStorage.setItem(KEY,JSON.stringify(state));
+    return true;
+  }catch(err){
+    console.error('Save error:',err);
+    alert('Imeshindikana kuhifadhi taarifa. Hakikisha browser inaruhusu kuhifadhi data na nafasi ya simu ipo.');
+    return false;
+  }
+}
+function saveRender(){if(save())render();}
+const sum=a=>a.reduce((n,x)=>n+x.amount,0);
+const totals=()=>{const t=blank();state.expenses.forEach(x=>t[x.category]+=x.amount);return t;};
+const spent=()=>sum(state.expenses.filter(x=>x.category!=='Akiba'));
+const savings=()=>sum(state.expenses.filter(x=>x.category==='Akiba'));
+const balance=()=>state.boom-spent()-savings();
+
+function fillSelects(){
+  const options=CATS.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join('');
+  $('category').innerHTML=options;
+  $('budgetCategory').innerHTML=options;
+  $('filterCategory').innerHTML='<option value="ALL">Makundi yote</option>'+options;
+}
+function sync(){
+  $('boom').value=state.boom||'';
+  $('start').value=state.start;
+  $('end').value=state.end;
+  $('dailyLimit').value=state.dailyLimit||'';
+  $('expenseDate').value=iso(today());
+  $('budgetAmount').value=state.budgets[$('budgetCategory').value]||'';
+}
+
+$('budgetCategory').addEventListener('change',function(){
+  $('budgetAmount').value=state.budgets[$('budgetCategory').value]||'';
+});
+
+$('boomForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const b=Number($('boom').value),s=$('start').value,en=$('end').value;
+  if(!Number.isFinite(b)||b<0||!parseDate(s)||!parseDate(en)||en<s){alert('Weka kiasi na tarehe sahihi. Tarehe ya mwisho isiwe kabla ya tarehe ya kuanza.');return;}
+  state.boom=b;state.start=s;state.end=en;
+  if(save()){render();alert('Taarifa za boom zimehifadhiwa kikamilifu.');}
+});
+
+$('expenseForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const description=$('description').value.trim(),amount=Number($('amount').value),category=$('category').value,date=$('expenseDate').value;
+  if(!description||description.length>100||!Number.isFinite(amount)||amount<=0||!CATS.includes(category)||!parseDate(date)){alert('Jaza taarifa zote kwa usahihi.');return;}
+  state.expenses.push({id:makeId(),description,amount,category,date});
+  if(save()){
+    render();
+    $('description').value='';
+    $('amount').value='';
+    $('expenseDate').value=iso(today());
+    alert(category==='Akiba'?'Akiba imehifadhiwa kikamilifu.':'Matumizi yamehifadhiwa kikamilifu.');
+  }else{
+    state.expenses.pop();
+  }
+});
+
+$('budgetForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const c=$('budgetCategory').value,n=Number($('budgetAmount').value);
+  if(!CATS.includes(c)||!Number.isFinite(n)||n<0){alert('Weka bajeti sahihi.');return;}
+  const previous=state.budgets[c];state.budgets[c]=n;
+  if(save()){render();$('budgetAmount').value=n;alert('Bajeti imehifadhiwa.');}
+  else state.budgets[c]=previous;
+});
+
+$('limitForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const n=Number($('dailyLimit').value);
+  if(!Number.isFinite(n)||n<0){alert('Weka kikomo sahihi.');return;}
+  const previous=state.dailyLimit;state.dailyLimit=n;
+  if(save()){render();alert('Kikomo cha matumizi kimehifadhiwa.');}
+  else state.dailyLimit=previous;
+});
+
+function filtered(){
+  const q=$('search').value.trim().toLowerCase(),c=$('filterCategory').value;
+  return state.expenses.slice().sort((a,b)=>b.date.localeCompare(a.date)).filter(x=>(c==='ALL'||x.category===c)&&(!q||(x.description+' '+x.category+' '+x.date+' '+x.amount).toLowerCase().includes(q)));
+}
+$('search').addEventListener('input',renderHistory);
+$('filterCategory').addEventListener('change',renderHistory);
+$('clearFilters').addEventListener('click',function(){$('search').value='';$('filterCategory').value='ALL';renderHistory();});
+
+function renderCategories(){
+  const t=totals();
+  $('categorySummary').innerHTML=CATS.map(c=>{
+    const b=state.budgets[c],u=t[c],d=b-u,p=b?Math.min(100,u/b*100):0,over=b>0&&u>b;
+    return '<article class="category"><div class="cat-top"><span>'+esc(c)+'</span><span class="badge">'+(b?Math.round(p)+'%':'Hakuna bajeti')+'</span></div><div class="cat-line">Bajeti: '+money(b)+'</div><div class="cat-line">'+(c==='Akiba'?'Umeweka':'Umetumia')+': '+money(u)+'</div><div class="track"><div class="fill" style="width:'+p+'%;background:'+(over?'var(--red)':'var(--cyan)')+'"></div></div><div class="cat-balance '+(over?'red':'green')+'">'+(d<0?'Umezidisha: ':'Baki: ')+money(Math.abs(d))+'</div></article>';
+  }).join('');
+}
+function renderDaily(){
+  const todayString=iso(today());
+  const todayTotal=sum(state.expenses.filter(x=>x.date===todayString&&x.category!=='Akiba'));
+  const limit=state.dailyLimit,remaining=limit-todayTotal;
+  $('todaySpent').textContent=money(todayTotal);
+  $('todayBalance').textContent=money(remaining);
+  $('todayBalance').className='stat-value '+(remaining<0?'red':'green');
+  $('todayStatus').textContent=limit>0?(remaining<0?'Umezidisha':'Ndani ya kikomo'):'Hakijawekwa';
+  $('todayStatus').className='stat-value '+(limit>0&&remaining<0?'red':'green');
+  const pct=limit>0?Math.min(100,todayTotal/limit*100):0;
+  $('todayBar').style.width=pct+'%';
+  $('todayBar').style.background=limit>0&&todayTotal>limit?'var(--red)':'var(--cyan)';
+  $('todayNote').textContent=limit>0?(remaining<0?'Umezidisha kikomo cha leo kwa '+money(Math.abs(remaining))+'.':'Bado unaweza kutumia hadi '+money(Math.max(0,remaining))+' leo.'):'Weka kikomo cha matumizi ya leo.';
+}
+function rende
